@@ -1,0 +1,10 @@
+const root=document.documentElement, theme=document.querySelector('#theme'), menu=document.querySelector('#menu'), nav=document.querySelector('#nav-links');
+function syncTheme(){theme.setAttribute('aria-label',root.dataset.theme==='dark'?'Switch to light mode':'Switch to dark mode')}
+syncTheme();theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}syncTheme()});
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});document.querySelectorAll('.project').forEach(p=>{p.hidden=b.dataset.filter!=='all'&&p.dataset.category!==b.dataset.filter})}));
+document.querySelector('#year').textContent=new Date().getFullYear();
+const repoSearch=document.getElementById('repo-search'),repoCategory=document.getElementById('repo-category'),groups=[...document.querySelectorAll('.repo-group')];
+function filterRepos(){let count=0;let total=document.querySelectorAll('.repo-card').length;let term=repoSearch.value.trim().toLowerCase();for(const group of groups){let groupCount=0;for(const card of group.querySelectorAll('.repo-card')){let match=(repoCategory.value==='all'||repoCategory.value===group.dataset.group)&&card.textContent.toLowerCase().includes(term);card.hidden=!match;if(match){groupCount++;count++}}group.hidden=groupCount===0;group.querySelector('.repo-group-count').textContent=groupCount}document.querySelector('#repo-count').textContent='Showing '+count+' of '+total+' repositories';document.querySelector('#repo-empty').hidden=count!==0}
+repoSearch.addEventListener('input',filterRepos);repoCategory.addEventListener('change',filterRepos);

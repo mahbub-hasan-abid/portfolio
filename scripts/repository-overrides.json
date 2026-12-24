@@ -1,0 +1,162 @@
+{
+  "Meal-management": {
+    "group": 0,
+    "description": "Browse meals, ingredients and preparation steps; save favorites in a Flutter interface."
+  },
+  "Sales-tracking-with-heatmap": {
+    "group": 0,
+    "description": "Flutter sales-tracking app with a heatmap."
+  },
+  "Flutter-E-commerce": {
+    "group": 0,
+    "description": "Flutter and Firebase e-commerce project."
+  },
+  "testzavi": {
+    "group": 0,
+    "description": "Daraz-style Flutter assignment with GetX, MVC and FakeStore API."
+  },
+  "flutter_responsive_Fitness_Dashboard_UI": {
+    "group": 0,
+    "description": "A responsive fitness dashboard UI built with Flutter, optimized for various devices."
+  },
+  "WATN": {
+    "group": 0,
+    "description": "Flutter starter project."
+  },
+  "Hall-Dining-Management": {
+    "group": 0,
+    "description": "Dart hall dining management repository."
+  },
+  "Automated-Inventory-Management-System": {
+    "group": 0,
+    "description": "Flutter and Firebase inventory management for macOS, Windows and the web."
+  },
+  "flutter_test": {
+    "group": 0,
+    "description": "Flutter experiments and practice."
+  },
+  "hive-device_offline_storage": {
+    "group": 0,
+    "description": "Flutter offline-storage experiment."
+  },
+  "guinea_flutter": {
+    "group": 0,
+    "description": "Flutter experiment."
+  },
+  "flutter-UI-design": {
+    "group": 0,
+    "description": "Flutter UI design practice."
+  },
+  "English-to-Bangla-Dictionary-extension": {
+    "group": 1,
+    "description": "Chrome extension displaying Bangla translations for selected English words."
+  },
+  "online-shop": {
+    "group": 1,
+    "description": "Web shop built with HTML, CSS, PHP and MySQL."
+  },
+  "Backend_nodejs_tutorial": {
+    "group": 1,
+    "description": ""
+  },
+  "Web_test_project": {
+    "group": 1,
+    "description": "Practice web project using HTML, CSS, PHP and MySQL."
+  },
+  "mail-sender-using-SMTP-server": {
+    "group": 1,
+    "description": ""
+  },
+  "cf-status": {
+    "group": 1,
+    "description": "Codeforces account statistics."
+  },
+  "denTallo": {
+    "group": 1,
+    "description": "Responsive dental hospital site developed for the Future Ready Talent internship."
+  },
+  "Ride-Share-Simulation-Project-": {
+    "group": 2,
+    "description": "Python ride-sharing simulation repository."
+  },
+  "Computer-Graphic-Project-": {
+    "group": 2,
+    "description": ""
+  },
+  "COD-Calculation": {
+    "group": 2,
+    "description": "COD calculation."
+  },
+  "computer-graphics-and-image-processing": {
+    "group": 2,
+    "description": ""
+  },
+  "Cryptography-Paper": {
+    "group": 2,
+    "description": "Cryptography research repository."
+  },
+  "Routing-and-Switching-Cisco-Packet-Tracer": {
+    "group": 2,
+    "description": ""
+  },
+  "Compiler-Design-and-Automata-": {
+    "group": 2,
+    "description": ""
+  },
+  "CP-Solutions": {
+    "group": 2,
+    "description": "Competitive programming solutions in C, C++ and Java."
+  },
+  "Implement-Numerical-Methods-Using-Python": {
+    "group": 2,
+    "description": ""
+  },
+  "Chatbot-Using-Python": {
+    "group": 2,
+    "description": "Python and SQL chatbot project."
+  },
+  "Precipitation-Prediction": {
+    "group": 2,
+    "description": "Python GUI simulation of precipitation using Milne’s method."
+  },
+  "Operating-Sytem": {
+    "group": 2,
+    "description": ""
+  },
+  "Simulation": {
+    "group": 2,
+    "description": ""
+  },
+  "bangla_text_to_voice": {
+    "group": 2,
+    "description": "Python script for converting Bengali text and Excel input to speech."
+  },
+  "7th-semester": {
+    "group": 2,
+    "description": "Semester coursework."
+  },
+  "8th": {
+    "group": 2,
+    "description": "Semester coursework."
+  },
+  "portfolio": {
+    "group": 3,
+    "description": "Personal portfolio showcasing my software development, academic research, projects, and professional achievements."
+  },
+  "mahbub-hasan-abid.github.io": {
+    "group": 3,
+    "description": "Existing Job Apply Auto Fill website."
+  },
+  "mahbub-hasan-abid": {
+    "group": 3,
+    "description": "GitHub profile README."
+  },
+  "CV": {
+    "group": 3,
+    "description": "CV repository."
+  },
+  "Practical-Digital-Product-Design-2025-Free": {
+    "group": 3,
+    "description": "Fork of a third-party Bengali product design learning resource."
+  }
+}
